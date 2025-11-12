@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Profil pribadi saya</title>
+    <style>
+    body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(70, 16, 170);
+    text-align: left;
+    line-height: 1.5;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: black;
+}
+
+.container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ils p {
+    text-align: center;
+    margin: 0 auto;
+}
+
+img {
+    display: block;
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 60%/60%;
+    border: 3px solid lightblue;
+}
+
+.table {
+    width: 60%;
+    margin: 60px auto;
+    border-collapse: collapse;
+    background-color: white;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.table td {
+    border: 1px solid #999;
+    padding: 10px 15px;
+}
+
+.table th {
+    padding: 12px;
+    border: 1px solid white;
+    text-align: center;
+    background-color: lightblue;
+}
+
+.daftar {
+    width: 60%;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.daftar h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.daftar ul, 
+.daftar ol {
+    list-style-position: inside; 
+    padding: 0;
+    margin: 10px 0;
+}
+
+.daftar ul li,
+.daftar ol li {
+    text-align: center;
+    margin: 5px 0;
+}
+
+.formulir {
+    width: 60%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.formulir label {
+    display: block;
+    margin: 10px auto 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.formulir input[type="text"],
+.formulir input[type="email"] {
+    width: 90%;
+    padding: 8px;
+    margin: 8px auto;
+    border: 1px solid salmon;
+    border-radius: 5px;
+    display: block;
+}
+
+.formulir .radio,
+.formulir .checkbox {
+    text-align: center;
+    margin: 10px auto;
+}
+
+.formulir input[type="radio"],
+.formulir input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.formulir input[type="submit"] {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 15px;
+}
+
+.formulir input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="ils">
+        <h1>profil saya</h1>
+        <p>nama: Siti hajar</p>
+        <p>NIM: 246270016</p>
+        <p>hobi: tidur</p>
+    </div>
+     <img src="WhatsApp Image 2025-11-12 at 02.07.04.jpeg" alt="fotoku">
+     </div>
+    <div class="container table">
+    <table border="1">
+         <tr>
+            <th>Nama</th>
+            <td>siti hajar</td>
+        </tr>
+        <tr>
+            <th>Tanggal Lahir</th>
+            <td>24 maret 2006</td>
+        </tr>
+        <tr>
+            <th>Alamat</th>
+            <td>luwuk</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>sijaarr@gmail.com</td>
+        </tr>
+    </table>
+    </div>
+    <div class="daftar">
+        <div>
+        <h3>Daftar hobi</h3>
+        <ul>
+            <li>naik gunung</li>
+            <li>traveling</li>
+            <li>membaca</li>
+        </ul>
+        </div>
+        <div>
+            <h3>aktivitas favorit</h3>
+            <ol>
+                <li>tidur</li>
+                <li>main hp</li>
+                <li>makan</li>
+            </ol>
+        </div>
+    </div>
+    <div class="formulir">
+        <h3>formulir</h3>
+         <form>
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname"><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname">
+        </form> 
+        <div class="radio">
+            <input type="radio" id="css" name="fav_language" value="CSS">
+            <label for="css">laki laki</label><br>
+            <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+            <label for="javascript">perempuan</label> 
+        </div>
+        <div class="checkbox">
+             <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+            <label for="vehicle1">bernyanyi</label><br>
+            <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+            <label for="vehicle2">mewarnai</label><br>
+            <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+            <label for="vehicle3">bermain</label><br> 
+            <input type="submit"> 
+        </div>
+    </div>
+
+</body>
+</html>
